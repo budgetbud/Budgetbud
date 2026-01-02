@@ -1,0 +1,20 @@
+# BudgetBud
+
+All-in-one subscription platform with web, mobile, backend, and admin tools.
+
+## Structure
+- /frontend → React web app
+- /backend → Stripe + API server
+- /mobile → Expo iOS/Android app
+- /docs → Terms, Privacy, Deployment
+
+## Setup
+Each folder has its own README or package.json.
+
+## Deployment
+- Frontend: Vercel
+- Backend: Render
+- Mobile: Expo
+
+## Notes
+Environment variables are required. See .env.example.
